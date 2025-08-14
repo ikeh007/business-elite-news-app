@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Main content -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Custom Toolbar -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@android:color/transparent"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            android:layout_marginTop="5dp"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:contentInsetStartWithNavigation="0dp">
+
+
+            <!-- Centered logo -->
+            <ImageView
+                android:id="@+id/logo_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/bealites"
+                android:contentDescription="Logo" />
+
+        </androidx.appcompat.widget.Toolbar>
+
+        <!-- Horizontal scroll with category buttons -->
+        <HorizontalScrollView
+            android:id="@+id/horizontal_buttons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/toolbar"
+            android:layout_margin="4dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.SearchView
+                    android:id="@+id/search_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:queryHint="Search news"
+                    android:layout_gravity="center" />
+
+                <!-- Category Buttons -->
+                <Button android:id="@+id/btn_1" android:layout_width="wrap_content" android:layout_height="40dp" android:text="GENERAL" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+                <Button android:id="@+id/btn_2" android:layout_width="wrap_content" android:layout_height="40dp" android:text="BUSINESS" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+                <Button android:id="@+id/btn_3" android:layout_width="wrap_content" android:layout_height="40dp" android:text="SPORTS" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+                <Button android:id="@+id/btn_4" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:text="TECHNOLOGY" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+                <Button android:id="@+id/btn_5" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:text="LIFESTYLE" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+                <Button android:id="@+id/btn_6" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:text="ENTERTAINMENT" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+                <Button android:id="@+id/btn_7" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:text="BILLIONAIRES" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+                <Button android:id="@+id/btn_8" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:text="40 UNDER 40" android:layout_margin="6dp" android:background="@drawable/badge_red_bg" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- RecyclerView for news posts -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/horizontal_buttons"
+            android:padding="10dp"
+            android:layout_marginBottom="65dp"
+            android:scrollbars="vertical"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_post" />
+
+        <!-- Bottom Navigation -->
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottom_nav"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:background="?android:attr/windowBackground"
+            app:menu="@menu/bottom_nav_menu" />
+
+        <com.google.android.gms.ads.AdView
+            xmlns:ads="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/banner_ad_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_above="@+id/bottom_nav"
+            ads:adSize="BANNER"
+            ads:adUnitId="ca-app-pub-7008705915557363/1530830207" />
+
+    </RelativeLayout>
+
+
+
+    <!-- Navigation Drawer -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigation_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="true"
+        app:menu="@menu/drawer_menu"
+        app:headerLayout="@layout/header" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

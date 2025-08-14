@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BusinessElitesAfrica" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#F44D41</item>  <!-- ActionBar (Toolbar) color -->
+        <item name="colorPrimaryDark">#333333</item> <!-- StatusBar color -->
+        <item name="colorOnPrimary">@android:color/white</item> <!-- Toolbar text color -->
+    </style>
+
+    <style name="Theme.BusinessElitesAfrica" parent="Base.Theme.BusinessElitesAfrica" />
+</resources>

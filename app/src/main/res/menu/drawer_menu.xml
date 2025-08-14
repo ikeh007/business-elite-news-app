@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/drawer_profile"
+        android:title="Profile"
+        android:icon="@drawable/account_circle_24px"
+         />
+
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_home"
+            android:icon="@drawable/home_24px"
+            android:title= "Home"/>
+
+        <item android:id="@+id/nav_setting"
+            android:icon="@drawable/settings_24px"
+            android:title= "Settings"/>
+
+        <item android:id="@+id/nav_ui_mode"
+            android:icon="@drawable/dark_mode_24px"
+            android:title= "Mode (dark/light)"/>
+
+        <item android:id="@+id/nav_share_app"
+            android:icon="@drawable/share_24px"
+            android:title= "Share App"/>
+
+        <item android:id="@+id/nav_contact"
+            android:icon="@drawable/contact_mail_24px"
+            android:title= "Contact Us"/>
+
+        <item android:id="@+id/nav_about"
+            android:icon="@drawable/info_24px"
+            android:title= "About Us"/>
+
+    </group>
+    <item android:title="Categories">
+        <menu>
+            <group>
+                <item android:id="@+id/category_business"
+                    android:title="Business"
+                    android:icon="@drawable/corporate_fare_24px"/>
+                <item android:id="@+id/category_sports"
+                    android:title="Sports"
+                    android:icon="@drawable/sports_soccer_24px"/>
+                <item android:id="@+id/category_tech"
+                    android:title="Technology"
+                    android:icon="@drawable/devices_other_24px"/>
+                <item android:id="@+id/category_entertainment"
+                    android:title="Entertainment"
+                    android:icon="@drawable/person_celebrate_24px"/>
+                <item android:id="@+id/category_lifestyle"
+                    android:title="Lifestyle"
+                    android:icon="@drawable/digital_wellbeing_24px"/>
+                <item android:id="@+id/category_billionaires"
+                    android:title="Billionaires"
+                    android:icon="@drawable/money_24px"/>
+                <item android:id="@+id/category_under40"
+                    android:title="40 Under 40"
+                    android:icon="@drawable/award_star_24px"/>
+
+
+            </group>
+
+
+        </menu>
+
+    </item>
+
+
+</menu>

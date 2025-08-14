@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "411874688593",
+    "project_id": "business-elites-africa-50074",
+    "storage_bucket": "business-elites-africa-50074.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411874688593:android:8175a3db651967008d0270",
+        "android_client_info": {
+          "package_name": "com.businesselitesafrica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2latZoxL8nBdRPRsEMu43b31mrn-_uUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
